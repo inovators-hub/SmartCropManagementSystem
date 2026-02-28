@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }}</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        nav { 
+            background: rgba(30, 60, 114, 0.95);
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            display: flex;
+            gap: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        nav a { 
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #4ecca3; }
+        .container { 
+            max-width: 500px;
+            margin: 2rem auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        h1 { 
+            color: #d32f2f;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        p { 
+            color: #666;
+            margin: 1rem 0;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+        a { 
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(135deg, #4ecca3 0%, #2ecc71 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(78, 204, 163, 0.3);
+        }
+        a:hover { 
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(78, 204, 163, 0.4);
+        }
+        @media (max-width: 600px) {
+            .container { padding: 1.5rem; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/">🌾 Smart Crop Management System</a>
+        <a href="/crop-recommend">Crop</a>
+        <a href="/fertilizer">Fertilizer</a>
+    </nav>
+    <div class="container">
+        <h1>⚠️ Error</h1>
+        <p>We couldn't process your request. Please check your inputs and try again.</p>
+        <p style="font-size: 0.9rem; color: #999;">Make sure all fields are filled correctly and try a valid city name.</p>
+        <a href="/">← Back to Home</a>
+    </div>
+</body>
+</html>

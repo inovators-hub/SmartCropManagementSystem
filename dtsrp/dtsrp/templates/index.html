@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }}</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        nav { 
+            background: rgba(30, 60, 114, 0.95);
+            padding: 1.2rem 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+        nav a { 
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+            border-bottom: 2px solid transparent;
+            padding: 0.5rem 0;
+        }
+        nav a:hover { 
+            color: #4ecca3;
+            border-bottom-color: #4ecca3;
+        }
+        .container { 
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem 2rem;
+        }
+        .hero { 
+            background: white;
+            padding: 0;
+            border-radius: 15px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+            max-width: 700px;
+            overflow: hidden;
+        }
+        .hero-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .hero-content {
+            padding: 2.5rem;
+            text-align: center;
+        }
+        h1 { 
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        .subtitle {
+            color: #4ecca3;
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        p { 
+            color: #555;
+            margin: 1rem 0;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+        .buttons { 
+            margin-top: 2.5rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .buttons a:last-child {
+            grid-column: 1 / -1;
+        }
+        a.btn { 
+            display: inline-block;
+            padding: 1rem 1.5rem;
+            background: linear-gradient(135deg, #4ecca3 0%, #2ecc71 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(78, 204, 163, 0.3);
+            font-size: 0.95rem;
+        }
+        a.btn:hover { 
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(78, 204, 163, 0.4);
+        }
+        @media (max-width: 600px) {
+            .hero-content { padding: 1.5rem; }
+            h1 { font-size: 1.8rem; }
+            .buttons { grid-template-columns: 1fr; }
+            nav { flex-wrap: wrap; gap: 1rem; }
+            .hero-image { height: 180px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/">🌾 Smart Crop Management System</a>
+        <a href="/crop-recommend">Crop Recommendation</a>
+        <a href="/fertilizer">Fertilizer</a>
+    </nav>
+    <div class="container">
+        <div class="hero">
+            <img src="/static/images/modern_sustainable_a_0b5355cd.jpg" alt="Sustainable Agriculture" class="hero-image">
+            <div class="hero-content">
+                <h1>🌾 Smart Crop Management System</h1>
+                <p class="subtitle">Efficient Agricultural Assistant</p>
+                <p>Get intelligent recommendations for your farm using AI and real-time weather data.</p>
+                <p style="font-size: 0.9rem; color: #888;">Optimize your crop yields with data-driven insights.</p>
+                <div class="buttons">
+                    <a href="/crop-recommend" class="btn">🌱 Crop Recommendation</a>
+                    <a href="/fertilizer" class="btn">🧪 Fertilizer Guide</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
